@@ -7,6 +7,7 @@ Welcome to the wiki for the **CMJM Lab** (Computational Multidata Junction in Me
 | 🛠 **Stack** | [Hugo](https://gohugo.io/) (custom theme) + GitHub Pages |
 | 🚀 **Deploys from** | `main` branch, via GitHub Actions |
 
+
 > 👋 **New lab member?** You don't need to read this whole page. Follow **[Add Yourself to the Lab Website](Add-Yourself-to-the-Lab-Website)**. It takes about 5 minutes and you only need a web browser.
 
 ---
