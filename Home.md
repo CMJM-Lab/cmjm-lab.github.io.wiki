@@ -73,6 +73,8 @@ hugo.toml       Site config: title, PI info, navigation menu
 
 ### Add a team member
 
+[Add Yourself to the Lab Website](https://github.com/CMJM-Lab/cmjm-lab.github.io/wiki/Add-Yourself-to-the-Lab-Website)
+
 1. Put their photo in `static/img/people/`. A square image works best.
 2. Create `content/people/firstname-lastname.md`:
 
