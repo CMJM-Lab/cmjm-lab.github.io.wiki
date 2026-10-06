@@ -36,7 +36,7 @@ links:
 4. Click the green **Commit changes...** button.
 5. Choose **"Create a new branch"** and name it `add-people-yourname`, then click **Propose changes**.
 
-<img width="100%" alt="Screenshot 2026-10-06 at 16 00 56" src="https://github.com/user-attachments/assets/f56bda80-5fc9-44d4-8065-a9552a4ac7f7" />
+<img width="30%" alt="Screenshot 2026-10-06 at 16 00 56" src="https://github.com/user-attachments/assets/f56bda80-5fc9-44d4-8065-a9552a4ac7f7" />
 
 6. On the next page, click **Create pull request**.
 7. On the right side, click **Reviewers** and add **`bobbyphtr`** and **`taiwaness`**.
@@ -47,7 +47,7 @@ links:
 2. Open this link, **after changing `yourname` in the address to your branch name from Step 1**:
    https://github.com/CMJM-Lab/cmjm-lab.github.io/upload/add-people-yourname/static/img/people
 
-<img width="100%" alt="Screenshot 2026-10-06 at 16 02 46" src="https://github.com/user-attachments/assets/9acf857f-3e92-4e6e-856c-aadc03e7ba57" />
+<img width="40%" alt="Screenshot 2026-10-06 at 16 02 46" src="https://github.com/user-attachments/assets/9acf857f-3e92-4e6e-856c-aadc03e7ba57" />
 
 3. Drag your photo into the page.
 4. Make sure **"Commit directly to the `add-people-yourname` branch"** is selected, then click **Commit changes**.
