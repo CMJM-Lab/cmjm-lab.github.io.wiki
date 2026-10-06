@@ -42,7 +42,7 @@ links:
 
 1. Rename your photo to match the `image` line from Step 1, e.g. `yourname.jpg`.
 2. Open this link, **after changing `yourname` in the address to your branch name from Step 1**:
-   `https://github.com/CMJM-Lab/cmjm-lab.github.io/upload/add-people-yourname/static/img/people`
+   https://github.com/CMJM-Lab/cmjm-lab.github.io/upload/add-people-yourname/static/img/people
 3. Drag your photo into the page.
 4. Make sure **"Commit directly to the `add-people-yourname` branch"** is selected, then click **Commit changes**.
 
