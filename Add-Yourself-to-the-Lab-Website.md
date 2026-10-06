@@ -36,7 +36,7 @@ links:
 4. Click the green **Commit changes...** button.
 5. Choose **"Create a new branch"** and name it `add-people-yourname`, then click **Propose changes**.
 
-<img width="30%" alt="Screenshot 2026-10-06 at 16 00 56" src="https://github.com/user-attachments/assets/f56bda80-5fc9-44d4-8065-a9552a4ac7f7" />
+<img width="40%" alt="Screenshot 2026-10-06 at 16 00 56" src="https://github.com/user-attachments/assets/f56bda80-5fc9-44d4-8065-a9552a4ac7f7" />
 
 6. On the next page, click **Create pull request**.
 7. On the right side, click **Reviewers** and add **`bobbyphtr`** and **`taiwaness`**.
@@ -51,7 +51,7 @@ links:
 
 3. Drag your photo into the page.
 4. Make sure **"Commit directly to the `add-people-yourname` branch"** is selected, then click **Commit changes**.
-<img width="100%" alt="Screenshot 2026-10-06 at 16 03 49" src="https://github.com/user-attachments/assets/e92c843d-3eb9-4f1e-b295-ce6e9faa0d8a" />
+<img width="40%" alt="Screenshot 2026-10-06 at 16 03 49" src="https://github.com/user-attachments/assets/e92c843d-3eb9-4f1e-b295-ce6e9faa0d8a" />
 
 Your photo is added to the same pull request automatically.
 
