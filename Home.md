@@ -1,5 +1,3 @@
-# CMJM Lab Website
-
 Welcome to the wiki for the **CMJM Lab** (Computational Multidata Junction in Medicine) website. The lab is led by **Dr. Mei-Ju May Chen (陳玫如)** at the Master's Program in Smart Medicine and Health Informatics, International College, National Taiwan University.
 
 | | |
@@ -9,10 +7,13 @@ Welcome to the wiki for the **CMJM Lab** (Computational Multidata Junction in Me
 | 🛠 **Stack** | [Hugo](https://gohugo.io/) (custom theme) + GitHub Pages |
 | 🚀 **Deploys from** | `main` branch, via GitHub Actions |
 
+> 👋 **New lab member?** You don't need to read this whole page. Follow **[Add Yourself to the Lab Website](Add-Yourself-to-the-Lab-Website)**. It takes about 5 minutes and you only need a web browser.
+
 ---
 
 ## 📑 Contents
 
+- **[Add Yourself to the Lab Website](Add-Yourself-to-the-Lab-Website)**: step-by-step guide for new members
 - [Quick Start](#-quick-start)
 - [Repository Layout](#-repository-layout)
 - [Common Tasks](#-common-tasks)
@@ -73,7 +74,7 @@ hugo.toml       Site config: title, PI info, navigation menu
 
 ### Add a team member
 
-[Add Yourself to the Lab Website](https://github.com/CMJM-Lab/cmjm-lab.github.io/wiki/Add-Yourself-to-the-Lab-Website)
+> 💡 New members can add themselves through the browser by following **[Add Yourself to the Lab Website](Add-Yourself-to-the-Lab-Website)**. The steps below are for maintainers who add someone directly.
 
 1. Put their photo in `static/img/people/`. A square image works best.
 2. Create `content/people/firstname-lastname.md`:
