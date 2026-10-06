@@ -47,11 +47,11 @@ links:
 2. Open this link, **after changing `yourname` in the address to your branch name from Step 1**:
    https://github.com/CMJM-Lab/cmjm-lab.github.io/upload/add-people-yourname/static/img/people
 
-<img width="40%" alt="Screenshot 2026-10-06 at 16 02 46" src="https://github.com/user-attachments/assets/9acf857f-3e92-4e6e-856c-aadc03e7ba57" />
+<img width="60%" alt="Screenshot 2026-10-06 at 16 02 46" src="https://github.com/user-attachments/assets/9acf857f-3e92-4e6e-856c-aadc03e7ba57" />
 
 3. Drag your photo into the page.
 4. Make sure **"Commit directly to the `add-people-yourname` branch"** is selected, then click **Commit changes**.
-<img width="40%" alt="Screenshot 2026-10-06 at 16 03 49" src="https://github.com/user-attachments/assets/e92c843d-3eb9-4f1e-b295-ce6e9faa0d8a" />
+<img width="60%" alt="Screenshot 2026-10-06 at 16 03 49" src="https://github.com/user-attachments/assets/e92c843d-3eb9-4f1e-b295-ce6e9faa0d8a" />
 
 Your photo is added to the same pull request automatically.
 
