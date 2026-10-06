@@ -1,5 +1,3 @@
-# Add Yourself to the Lab Website (no installs needed)
-
 Everything happens on the GitHub website. It takes about 5 minutes. 🙂
 
 **You need:** a GitHub account (ask `bobbyphtr` to add you to the lab), and a **square** photo of yourself.
