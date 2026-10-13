@@ -15,6 +15,7 @@ Everything happens on the GitHub website. It takes about 5 minutes. 🙂
 ---
 title: "Your Name (中文名)"
 role: "Master's Student"
+joined: "YYYY-MM-DD"
 affiliation: "Master's Program in Smart Medicine and Health Informatics, National Taiwan University"
 image: "/img/people/yourname.jpg"
 intro: "Your Name is a Master's student in the CMJM Lab researching ..."
